@@ -26,6 +26,6 @@ Thus, 5 classes have been determined to match the functional specifications.
 * Key;
 * CryptAlgo.
 
-All these have been packaged into _engine_.
+All these classes have been packaged into _engine_.
 
  
