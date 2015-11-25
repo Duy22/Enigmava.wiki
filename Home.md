@@ -17,3 +17,14 @@ The program must follow the behaviour of the Enigma machine. That means it will:
 * allow him to encrypt a message;
 * allow him to decrypt a message;
 * be user-friendly (GUI).
+
+## Technical Specifications
+Thus, 5 classes have been determined to match the functional specifications.
+* Reflector;
+* Rotor;
+* Alphabet;
+* Key;
+* CryptAlgo.
+All these have been packaged into _engine_.
+
+ 
